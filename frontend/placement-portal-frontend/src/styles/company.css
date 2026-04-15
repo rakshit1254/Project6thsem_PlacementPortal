@@ -1,0 +1,83 @@
+/* Page background */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #1f4037, #99f2c8);
+}
+
+/* 🔥 MAIN CONTAINER WIDER */
+div {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px;
+}
+
+/* Headings */
+h2 {
+  color: #ffffff;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+/* Buttons */
+button {
+  padding: 12px 18px;
+  margin: 6px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: linear-gradient(45deg, #ff512f, #dd2476);
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.08);
+}
+
+/* 🔥 JOB CARDS BIGGER */
+div[style*="border"] {
+  width: 100% !important;
+  background: rgba(255, 255, 255, 0.15) !important;
+  border-radius: 18px !important;
+  padding: 25px !important;
+  margin: 20px 0 !important;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Applicants box */
+div[style*="gray"] {
+  background: rgba(255, 255, 255, 0.25) !important;
+  border-radius: 12px !important;
+  padding: 15px !important;
+  margin-top: 10px !important;
+}
+
+/* 🔥 ADD JOB FORM BIGGER */
+form {
+  width: 100%;
+  max-width: 700px;
+  margin: auto;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+/* Inputs & textarea */
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+/* Labels */
+label {
+  font-weight: bold;
+  color: white;
+}

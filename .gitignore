@@ -1,0 +1,17 @@
+# Backend
+backend/placementportal/target/
+backend/placementportal/uploads/
+
+# Frontend
+frontend/placement-portal-frontend/node_modules/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
